@@ -1,3 +1,5 @@
+
+
 # 🌳 Android Mind Map / Android 思维导图
 
 <div align="center">
@@ -30,11 +32,11 @@ app/src/main/java/org/fireking/xmind/
 ├── layout/                 # Layout strategies
 │   ├── LayoutStrategy.java        # Layout strategy interface
 │   ├── LayoutFactory.java         # Layout factory
-│   ├── HorizontalLayout.java      # Horizontal layout implementation
-│   ├── VerticalLayout.java        # Vertical layout implementation
-│   ├── RadialLayout.java          # Radial layout implementation
-│   ├── TreeLayout.java            # Tree layout implementation
-│   └── BalancedLayout.java        # Balanced layout implementation
+│   ├── HorizontalLayoutStrategy.java      # Horizontal layout implementation
+│   ├── VerticalLayoutStrategy.java        # Vertical layout implementation
+│   ├── RadialLayoutStrategy.java          # Radial layout implementation
+│   ├── TreeLayoutStrategy.java            # Tree layout implementation
+│   └── BalancedLayoutStrategy.java        # Balanced layout implementation
 ├── model/                  # Data models
 │   └── MindNodeBuilder.java       # Node builder
 ├── MindMapView.java        # Custom view for mind map
@@ -131,11 +133,11 @@ app/src/main/java/org/fireking/xmind/
 ├── layout/                 # 布局策略
 │   ├── LayoutStrategy.java        # 布局策略接口
 │   ├── LayoutFactory.java         # 布局工厂
-│   ├── HorizontalLayout.java      # 水平布局实现
-│   ├── VerticalLayout.java        # 垂直布局实现
-│   ├── RadialLayout.java          # 辐射布局实现
-│   ├── TreeLayout.java            # 树形布局实现
-│   └── BalancedLayout.java        # 均衡布局实现
+│   ├── HorizontalLayoutStrategy.java      # 水平布局实现
+│   ├── VerticalLayoutStrategy.java        # 垂直布局实现
+│   ├── RadialLayoutStrategy.java          # 辐射布局实现
+│   ├── TreeLayoutStrategy.java            # 树形布局实现
+│   └── BalancedLayoutStrategy.java        # 均衡布局实现
 ├── model/                  # 数据模型
 │   └── MindNodeBuilder.java       # 节点构建器
 ├── MindMapView.java        # 自定义视图
@@ -182,4 +184,4 @@ app/src/main/java/org/fireking/xmind/
 
 **Made with ❤️ by [FireKing]**
 
-</div> 
+</div>
