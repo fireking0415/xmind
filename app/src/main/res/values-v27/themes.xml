@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.XMind" parent="Base.Theme.XMind">
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
